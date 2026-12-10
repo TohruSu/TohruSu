@@ -61,11 +61,12 @@ Alongside my research, I continue to work on Linux systems, developer tooling, a
 - **dotnet-outdated** · [#878](https://github.com/dotnet-outdated/dotnet-outdated/pull/878) — Fix central package file discovery when ancestor directories cannot be enumerated.
 - **argcomplete** · [#579](https://github.com/kislyuk/argcomplete/pull/579) — Preserve tilde-prefixed directory completions.
 - **flake8-bugbear** · [#619](https://github.com/PyCQA/flake8-bugbear/pull/619) — Improve exception-initializer analysis.
-- **Pode** · [#1827](https://github.com/Badgerati/Pode/pull/1827) — Fix HTTP chunked request parsing when the body arrives after the headers.
+- **py_webauthn** · [#301](https://github.com/duo-labs/py_webauthn/pull/301) — Fix validation and exception handling for credential public keys with missing COSE members.
 
 <details>
-<summary>More contributions (14)</summary>
+<summary>More contributions (15)</summary>
 
+- **Pode** · [#1827](https://github.com/Badgerati/Pode/pull/1827) — Fix HTTP chunked request parsing when the body arrives after the headers.
 - **diff_cover** · [#658](https://github.com/Bachmann1234/diff_cover/pull/658) — Fix changed-line numbering when Git marks a missing final newline.
 - **jusText** · [#61](https://github.com/miso-belica/jusText/pull/61) — Fix browser-compatible HTML charset decoding.
 - **bump-my-version** · [#465](https://github.com/callowayproject/bump-my-version/pull/465) — Preserve configuration file line endings during version bumps.
